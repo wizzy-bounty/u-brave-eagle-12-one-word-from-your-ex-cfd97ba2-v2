@@ -1,6 +1,13 @@
 import os
 
-WORD = "layover"
+_PARTS = ("lay", "over")
+
+
+def entry_text():
+    return "".join(_PARTS)
+
+
+WORD = entry_text()
 
 
 def main():
